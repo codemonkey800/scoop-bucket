@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "A fast, single-binary static file server with a built-in file browser and viewers",
   "homepage": "https://github.com/codemonkey800/serv",
   "license": "MIT",
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/codemonkey800/serv/releases/download/v0.4.0/serv-cli-x86_64-pc-windows-msvc.zip",
-      "hash": "1f5a0ed7f7709bc692dd4f7952b2f7a5b77012c94025db09a661e3f28f5e0f5c"
+      "url": "https://github.com/codemonkey800/serv/releases/download/v0.5.0/serv-cli-x86_64-pc-windows-msvc.zip",
+      "hash": "469ed1c14c07ef85525754d709963de32996a03de8656e6c84d0681a26826a9f"
     },
     "arm64": {
-      "url": "https://github.com/codemonkey800/serv/releases/download/v0.4.0/serv-cli-aarch64-pc-windows-msvc.zip",
-      "hash": "ee0c564f869c0c4aa9b5437f4290c71310549474391ae332f8d126a058d4f0ef"
+      "url": "https://github.com/codemonkey800/serv/releases/download/v0.5.0/serv-cli-aarch64-pc-windows-msvc.zip",
+      "hash": "0813039bd5c0310104e77e41b0f83ff89c40685cd5959d359f51c6d4fd111c1f"
     }
   },
   "bin": "serv.exe",
