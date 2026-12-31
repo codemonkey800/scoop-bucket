@@ -1,5 +1,5 @@
 {
-  "version": "0.8.1",
+  "version": "0.9.0",
   "description": "Self-hosted file server with a web file browser, uploads and WebDAV",
   "homepage": "https://codemonkey800.github.io/serv/",
   "license": "MIT",
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/codemonkey800/serv/releases/download/v0.8.1/serv-cli-x86_64-pc-windows-msvc.zip",
-      "hash": "0baec795e033887da347febfd92e11d5fccb8102b11b3ac8cfaadacb1f573b08"
+      "url": "https://github.com/codemonkey800/serv/releases/download/v0.9.0/serv-cli-x86_64-pc-windows-msvc.zip",
+      "hash": "363b59064b522043b46b5a14fd8e2b568992bc9520ab3e2363d84feeaee46e3e"
     },
     "arm64": {
-      "url": "https://github.com/codemonkey800/serv/releases/download/v0.8.1/serv-cli-aarch64-pc-windows-msvc.zip",
-      "hash": "01eb2af811b6101d3ae224df1d03e644ff2ad1040dcbfdc9795d7de5eb6a5995"
+      "url": "https://github.com/codemonkey800/serv/releases/download/v0.9.0/serv-cli-aarch64-pc-windows-msvc.zip",
+      "hash": "194189c2d78f359499f2dd46efa1e85b2ccf3d736b90497c3f3c834bae24dce7"
     }
   },
   "bin": "serv.exe",
